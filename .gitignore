@@ -25,9 +25,22 @@ dist-ssr
 
 # Variables de entorno locales
 .env
+.env.*
+!.env.example
 
 # Playwright
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Cobertura de tests
+/coverage/
+
+# Claude Code
+.claude/
+CLAUDE.md
+.github/modernize/
+
+# Datos
+*.csv
